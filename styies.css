@@ -1,0 +1,42 @@
+/* تنسيق عام للصفحة */
+body {
+  background-color: #f9f9f9;
+  font-family: 'Cairo', sans-serif;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>عبدالله | تواصل معي</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>تواصل معي</h1>
+    <nav>
+      <a href="index.html">عني</a>
+      <a href="gallery.html">معرض الصور</a>
+      <a href="services.html">الخدمات</a>
+      <a href="contact.html">تواصل</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>أرسل لي رسالة</h2>
+    <form>
+      <input type="text" name="name" placeholder="الاسم" required>
+      <input type="email" name="email" placeholder="البريد الإلكتروني" required>
+      <textarea name="message" placeholder="اكتب رسالتك هنا..." required></textarea>
+      <button type="submit">إرسال</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 عبدالله. جميع الحقوق محفوظة.</p>
+  </footer>
+</body>
+</html>
